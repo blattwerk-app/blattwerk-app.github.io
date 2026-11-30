@@ -4927,6 +4927,24 @@ TOPICS.push(
   rows:ST('Die Lehrkraft spricht lustig und freundlich deutlich vor. Die Kinder hören: Am Ende klingt es gleich. Wie schreibt man es?','Merkkasten lesen, Verlängerungsprobe an Beispielen ausprobieren, Lückentext und Tabelle bearbeiten.','Regel gemeinsam formulieren: „Ich verlängere das Wort: lustiger – g, freundlicher – ch.“ Ergebnisse vergleichen.','Kinder lesen ihre Winter-Sätze vor, die anderen hören auf -ig und -lich.',['Tafel, Wortkarten','Arbeitsblatt','Tafel','Heft'])}}
 );
 
+/* teil:2026-11-30_erkaeltung.js */
+TOPICS.push(
+{id:'erkaeltung',fach:'su',titel:'Gesund durch den Winter: Erkältung und Hygiene',bereich:'Natur und Leben',kl:[3,4],mon:[12,1,2],
+ desc:'Wie sich Erkältungen verbreiten und was wir mit Händewaschen, Niesen in die Armbeuge und Lüften dagegen tun können.',
+ kompetenz:'Natur und Leben – Körper und Gesundheit: Die Kinder erklären, wie Erkältungsviren übertragen werden, und wenden einfache Hygieneregeln zum Schutz vor Ansteckung an.',
+ blocks:()=>[
+  TX('Im Winter haben viele Menschen Schnupfen, Husten oder Halsweh. Dann sind sie erkältet. Eine Erkältung wird meist von Viren ausgelöst. Viren sind so winzig, dass man sie nicht sehen kann.\n\nWenn ein kranker Mensch niest oder hustet, fliegen winzige Tröpfchen durch die Luft. In den Tröpfchen sind Viren. Andere Menschen atmen sie ein. Viren kommen auch an die Hände und von dort an Türklinken oder Spielsachen. Wer sich dann ins Gesicht fasst, kann sich anstecken.\n\nDas schützt dich und andere:\n• Wasche deine Hände oft mit Seife, mindestens 20 Sekunden lang.\n• Niese und huste in die Armbeuge, nicht in die Hand.\n• Lüfte den Raum mehrmals am Tag. Öffne dabei das Fenster für einige Minuten ganz weit. Das heißt Stoßlüften.\n\nAuch genug Schlaf, Bewegung an der frischen Luft und gesundes Essen helfen deinem Körper. Dann kann er sich besser gegen Viren wehren.','info'),
+  GP('Setze die fehlenden Wörter ein.','Eine Erkältung wird meist von *Viren* ausgelöst. Beim Niesen fliegen winzige *Tröpfchen* durch die Luft. Ich wasche meine Hände mit *Seife*. Ich niese in die *Armbeuge*. Beim *Stoßlüften* öffne ich das Fenster für einige Minuten ganz weit.'),
+  TF('Richtig oder falsch? Kreuze an.',['+Viren sind so winzig, dass man sie nicht sehen kann.','-Man soll in die Hand niesen.','+Viren können über die Hände weitergegeben werden.','-Zum Händewaschen reichen zwei Sekunden.','+Genug Schlaf hilft dem Körper, sich gegen Viren zu wehren.']),
+  MT('Was passt zusammen? Verbinde.',['Erkältung = Schnupfen, Husten oder Halsweh','Tröpfchen = fliegen beim Niesen und Husten durch die Luft','Armbeuge = hier hinein niest und hustest du','Stoßlüften = das Fenster einige Minuten ganz weit öffnen']),
+  TB('Schützt das vor Ansteckung? Kreuze an.',['Was ich tue','ja','nein'],[['Ich wasche mir vor dem Essen die Hände.','?✗',''],['Ich huste anderen ins Gesicht.','','?✗'],['Ich niese in die Armbeuge.','?✗',''],['Ich lüfte das Klassenzimmer.','?✗',''],['Ich trinke aus der Flasche meines kranken Freundes.','','?✗']]),
+  LN('Wie können Viren von einem Kind zum anderen kommen? Erkläre.',2),
+  SC('Ich kann erklären, wie sich Erkältungsviren verbreiten.','Ich weiß, wie ich mich und andere schützen kann.')],
+ reihe:[['Hatschi! Wenn wir krank sind','Erfahrungen mit Erkältungen sammeln, Anzeichen benennen'],['Wie Viren wandern','Wege der Ansteckung: Tröpfchen und Hände'],['Richtig Hände waschen','Händewaschen üben, Schritte mit Bildkarten ordnen'],['Niesen, Husten, Lüften','Armbeuge und Stoßlüften, Klassenregeln aufstellen'],['Stark gegen Viren','Schlaf, Bewegung und Essen als Hilfe für den Körper; Plakat gestalten']],
+ stunde:{thema:'Wie Viren wandern und wie wir uns schützen',ziel:'Die Kinder können beschreiben, wie Erkältungsviren übertragen werden, und nennen drei Hygieneregeln.',
+  rows:ST('Die Lehrkraft spielt ein lautes „Hatschi!“ vor. Impulsfrage: „Was fliegt da gerade durch die Luft?“','Lesetext in Partnerarbeit, Lückentext und Zuordnung bearbeiten.','Hygieneregeln gemeinsam an der Tafel sammeln und als Klassenregeln festhalten, Tabelle vergleichen.','Händewaschen gemeinsam üben, dabei bis 20 zählen; Selbsteinschätzung.',['Tafel','Arbeitsblatt','Tafel, Plakat','Waschbecken, Seife, Arbeitsblatt'])}}
+);
+
 window.addEventListener('hashchange',route);
 route();
 
