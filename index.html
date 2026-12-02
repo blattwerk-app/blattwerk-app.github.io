@@ -4945,6 +4945,22 @@ TOPICS.push(
   rows:ST('Die Lehrkraft spielt ein lautes „Hatschi!“ vor. Impulsfrage: „Was fliegt da gerade durch die Luft?“','Lesetext in Partnerarbeit, Lückentext und Zuordnung bearbeiten.','Hygieneregeln gemeinsam an der Tafel sammeln und als Klassenregeln festhalten, Tabelle vergleichen.','Händewaschen gemeinsam üben, dabei bis 20 zählen; Selbsteinschätzung.',['Tafel','Arbeitsblatt','Tafel, Plakat','Waschbecken, Seife, Arbeitsblatt'])}}
 );
 
+/* teil:2026-12-02_kreis.js */
+TOPICS.push(
+{id:'kreis',fach:'ma',titel:'Der Kreis und der Zirkel',bereich:'Raum und Form',kl:[4],mon:[12,1],desc:'Mittelpunkt, Radius und Durchmesser kennenlernen und Kreise mit dem Zirkel zeichnen.',
+ kompetenz:'Raum und Form – Ebene Figuren: Die Kinder beschreiben den Kreis mit den Fachbegriffen Mittelpunkt, Radius und Durchmesser und zeichnen Kreise und Kreismuster sorgfältig mit dem Zirkel.',
+ blocks:()=>[TX('Ein Kreis ist eine runde Form ohne Ecken. In der Mitte liegt der Mittelpunkt. Man nennt ihn M.\n\nJeder Punkt auf der Kreislinie ist genau gleich weit vom Mittelpunkt entfernt. Diese Strecke vom Mittelpunkt bis zur Kreislinie heißt Radius. Man schreibt dafür r.\n\nEine gerade Strecke, die von der Kreislinie durch den Mittelpunkt bis zur anderen Seite geht, heißt Durchmesser. Man schreibt dafür d. Der Durchmesser ist doppelt so lang wie der Radius.\n\nMit dem Zirkel zeichnest du genaue Kreise. So geht es: Stelle den Radius am Lineal ein. Stich die Spitze vorsichtig in den Mittelpunkt. Halte den Zirkel oben am Griff fest und drehe ihn einmal ganz herum.','info'),
+  GP('Setze die fehlenden Wörter ein.','Der Punkt in der Mitte heißt *Mittelpunkt*. Die Strecke vom Mittelpunkt bis zur Kreislinie heißt *Radius*. Der *Durchmesser* geht durch den Mittelpunkt. Er ist *doppelt* so lang wie der Radius. Genaue Kreise zeichnest du mit dem *Zirkel*.'),
+  TF('Richtig oder falsch? Kreuze an.',['+Ein Kreis hat keine Ecken.','-Ein Kreis hat vier Ecken.','+Alle Punkte auf der Kreislinie sind gleich weit vom Mittelpunkt entfernt.','-Der Radius ist doppelt so lang wie der Durchmesser.','+Der Durchmesser geht durch den Mittelpunkt.']),
+  TB('Ergänze die Tabelle.',['Radius r','Durchmesser d'],[['2 cm','?4 cm'],['3 cm','?6 cm'],['?5 cm','10 cm'],['?4 cm','8 cm'],['1 cm','?2 cm']]),
+  MT('Was passt zusammen? Verbinde.',['M = Mittelpunkt','r = Radius','d = Durchmesser']),
+  DR('Zeichne mit dem Zirkel einen Kreis mit dem Radius 3 cm. Markiere den Mittelpunkt M und zeichne einen Radius und einen Durchmesser ein.',7,'kaestchen'),
+  SC('Ich kann Mittelpunkt, Radius und Durchmesser erklären.','Ich kann mit dem Zirkel einen Kreis zeichnen.')],
+ reihe:[['Runde Dinge in unserer Umwelt','Kreise suchen und Gegenstände umfahren'],['Mittelpunkt und Kreislinie','Kreise mit Schnur und Stift auf dem Schulhof legen'],['Radius und Durchmesser','Kreise falten, Strecken messen und vergleichen'],['Der Zirkel','Sicherer Umgang, Radius einstellen, Kreise zeichnen'],['Kreismuster','Muster mit dem Zirkel zeichnen und gestalten'],['Unsere Kreisbilder','Ausstellung und Beschreibung mit Fachbegriffen']],
+ stunde:{thema:'Kreise mit dem Zirkel zeichnen',ziel:'Die Kinder können Mittelpunkt, Radius und Durchmesser benennen und mit dem Zirkel einen Kreis mit vorgegebenem Radius zeichnen.',
+  rows:ST('Runde Gegenstände (Teller, Deckel, Münze) im Sitzkreis: „Wie zeichnen wir einen ganz genauen Kreis?“','Lesetext lesen, Zirkelregeln besprechen, Arbeitsblatt bearbeiten und Kreise zeichnen.','Ergebnisse vergleichen, Fachbegriffe M, r und d an der Tafel festhalten.','Kreise mit dem Lineal nachmessen: Stimmt der Radius?',['Runde Gegenstände','Arbeitsblatt, Zirkel, Lineal','Tafel','Lineal'])}}
+);
+
 window.addEventListener('hashchange',route);
 route();
 
