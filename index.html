@@ -4961,6 +4961,25 @@ TOPICS.push(
   rows:ST('Runde Gegenstände (Teller, Deckel, Münze) im Sitzkreis: „Wie zeichnen wir einen ganz genauen Kreis?“','Lesetext lesen, Zirkelregeln besprechen, Arbeitsblatt bearbeiten und Kreise zeichnen.','Ergebnisse vergleichen, Fachbegriffe M, r und d an der Tafel festhalten.','Kreise mit dem Lineal nachmessen: Stimmt der Radius?',['Runde Gegenstände','Arbeitsblatt, Zirkel, Lineal','Tafel','Lineal'])}}
 );
 
+/* teil:2026-12-04_e-winter.js */
+Object.assign(EN,{
+  winter:[['snow','Schnee','🌨️'],['snowflake','Schneeflocke','❄️'],['snowman','Schneemann','⛄'],['sledge','Schlitten','🛷'],['ice skates','Schlittschuhe','⛸️'],['skis','Skier','🎿'],['ice','Eis','🧊'],['hot chocolate','heiße Schokolade','☕'],['cold','kalt','🥶']]});
+EN_TOPICS.push(['winter','Winter fun (Spaß im Winter)']);
+
+TOPICS.push(
+{id:'e-winter',fach:'en',titel:'Winter fun',bereich:EK,kl:[3,4],mon:[12,1,2],desc:'Spaß im Schnee auf Englisch: Winterwörter, Vorschläge mit „Let’s …!“ und sagen, dass einem kalt ist.',
+ kompetenz:'Kommunikation – sprachliches Handeln: Die Kinder benennen Dinge aus dem Winter, machen mit „Let’s …!“ einfache Vorschläge und sagen, wie es ihnen geht.',
+ blocks:()=>[MA('vokabel',1,{thema:'winter',mode:'bild'},6),MA('vokabel',2,{thema:'winter',mode:'verbinden'},5),
+  TX('It’s winter. It’s cold and snowy.\nTim and Mia are in the park.\nMia: Let’s build a snowman!\nTim: Yes! Look, he has got a carrot nose.\nMia: Now let’s go sledging!\nTim: Brrr, I’m cold.\nMia: Let’s go home and drink hot chocolate!','plain'),
+  TF('Richtig oder falsch? Lies den Text und kreuze an.',['+It’s winter.','-Tim and Mia are at school.','+They build a snowman.','+Tim is cold.']),
+  MT('Match. Verbinde.',['Let’s build a snowman! = Lass uns einen Schneemann bauen!','Let’s go sledging! = Lass uns Schlitten fahren!','It’s snowing. = Es schneit.','I’m cold. = Mir ist kalt.','I like hot chocolate. = Ich mag heiße Schokolade.']),
+  DR('Draw your snowman. Male deinen Schneemann.',4),
+  SC('I can say winter words in English.','I can say: Let’s build a snowman!')],
+ reihe:[['Winter words','Wörter mit Bildkarten einführen'],['It’s snowing!','Wetter und Gefühle: It’s cold. I’m cold.'],['Let’s build a snowman!','Vorschläge mit Let’s … machen'],['Winter story','Kurze Geschichte lesen und verstehen'],['Winter fun','Lied, Spiel und Rollenspiel']],
+ stunde:{thema:'Let’s build a snowman!',ziel:'Die Kinder können Winterwörter nennen und mit „Let’s …!“ einen Vorschlag machen.',
+  rows:ST('Bild einer Schneelandschaft, Lehrkraft fragt: „What can you see?“','Wörter mit Bildkarten üben, Geschichte lesen, Arbeitsblatt bearbeiten.','Partnerarbeit: Vorschläge machen und antworten („Let’s go sledging!“ – „Yes!“).','Kinder zeigen ihren Schneemann und sagen: „My snowman has got …“',['Bild, Bildkarten','Arbeitsblatt','Partnerkarten','Arbeitsblatt'])}}
+);
+
 window.addEventListener('hashchange',route);
 route();
 
