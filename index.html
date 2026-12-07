@@ -4980,6 +4980,23 @@ TOPICS.push(
   rows:ST('Bild einer Schneelandschaft, Lehrkraft fragt: „What can you see?“','Wörter mit Bildkarten üben, Geschichte lesen, Arbeitsblatt bearbeiten.','Partnerarbeit: Vorschläge machen und antworten („Let’s go sledging!“ – „Yes!“).','Kinder zeigen ihren Schneemann und sagen: „My snowman has got …“',['Bild, Bildkarten','Arbeitsblatt','Partnerkarten','Arbeitsblatt'])}}
 );
 
+/* teil:2026-12-07_haut.js */
+TOPICS.push(
+{id:'haut',fach:'su',titel:'Unsere Haut',bereich:'Natur und Leben',kl:[3,4],mon:[12,1,2],
+ desc:'Was die Haut alles kann: schützen, fühlen, kühlen – und wie wir sie im Winter und im Sommer pflegen.',
+ kompetenz:'Natur und Leben – Körper und Gesundheit: Die Kinder beschreiben Aufgaben der Haut als Schutz- und Sinnesorgan und nennen Regeln, wie sie ihre Haut schützen und pflegen.',
+ blocks:()=>[
+  TX('Die Haut umhüllt unseren ganzen Körper. Sie ist unser größtes Organ.\n\nDie Haut schützt uns. Sie hält Schmutz und Krankheitserreger draußen. Sie schützt uns auch vor Kälte, Hitze und Sonne.\n\nMit der Haut fühlen wir. Wir spüren, ob etwas weich oder hart, warm oder kalt ist. Wir spüren auch Schmerz. Das warnt uns vor Gefahren. An den Fingerspitzen und an den Lippen fühlen wir besonders gut.\n\nWenn uns heiß ist, schwitzen wir. Der Schweiß kühlt die Haut. Wenn wir frieren, bekommen wir manchmal eine Gänsehaut.\n\nAn den Fingerspitzen hat die Haut feine Linien. Sie bilden ein Muster, den Fingerabdruck. Jeder Mensch hat einen eigenen Fingerabdruck.\n\nSo pflegst du deine Haut:\n• Wasche dich regelmäßig.\n• Schütze dich im Winter mit Mütze und Handschuhen vor Kälte.\n• Creme dich im Sommer mit Sonnencreme ein.\n• Halte kleine Wunden sauber und klebe ein Pflaster darauf.','info'),
+  GP('Setze die fehlenden Wörter ein.','Die Haut ist unser größtes *Organ*. Mit der Haut *fühlen* wir. Wenn uns heiß ist, *schwitzen* wir. Wenn wir frieren, bekommen wir manchmal eine *Gänsehaut*. Jeder Mensch hat einen eigenen *Fingerabdruck*.'),
+  TF('Richtig oder falsch? Kreuze an.',['+Die Haut schützt uns vor Schmutz und Krankheitserregern.','-Mit der Haut können wir nicht spüren, ob etwas warm oder kalt ist.','+An den Fingerspitzen fühlen wir besonders gut.','-Zwei Menschen haben immer den gleichen Fingerabdruck.','+Der Schweiß kühlt die Haut.']),
+  MT('Was passt zusammen? Verbinde.',['Schweiß = kühlt die Haut, wenn uns heiß ist','Gänsehaut = kann entstehen, wenn wir frieren','Schmerz = warnt uns vor Gefahren','Sonnencreme = schützt die Haut im Sommer']),
+  TB('Ist das gut für deine Haut? Kreuze an.',['Was ich tue','gut','nicht gut'],[['Ich creme mich im Sommer mit Sonnencreme ein.','?✗',''],['Ich bin bei Frost lange ohne Handschuhe draußen.','','?✗'],['Ich halte eine kleine Wunde sauber.','?✗',''],['Ich wasche mich regelmäßig.','?✗',''],['Ich liege mittags lange ohne Schutz in der Sonne.','','?✗']]),
+  SC('Ich kann erklären, wie die Haut uns schützt.','Ich weiß, wie ich meine Haut pflegen kann.')],
+ reihe:[['Eine Hülle für den ganzen Körper','Vorwissen sammeln, Aufgaben der Haut kennenlernen'],['Mit der Haut fühlen','Fühlkiste: weich und hart, warm und kalt ertasten'],['Wo fühlen wir am besten?','Tastversuche an Fingerspitze, Handrücken und Unterarm vergleichen'],['Schwitzen und Gänsehaut','Wie die Haut bei Hitze und Kälte reagiert'],['Jeder Fingerabdruck ist anders','Fingerabdrücke herstellen und mit der Lupe vergleichen'],['Haut schützen und pflegen','Regeln für Winter und Sommer, kleine Wunden versorgen; Plakat gestalten']],
+ stunde:{thema:'Was unsere Haut alles kann',ziel:'Die Kinder können drei Aufgaben der Haut nennen und beschreiben, wie sie ihre Haut schützen.',
+  rows:ST('Fühlkiste: Einige Kinder ertasten Gegenstände mit geschlossenen Augen. Impulsfrage: „Womit hast du das herausgefunden?“','Lesetext in Partnerarbeit lesen, Lückentext, Richtig-falsch-Aufgabe und Zuordnung bearbeiten.','Aufgaben der Haut an der Tafel sammeln (schützen, fühlen, kühlen), Tabelle gemeinsam vergleichen.','Fingerabdrücke herstellen und mit der Lupe betrachten; Selbsteinschätzung.',['Fühlkiste mit Alltagsgegenständen','Arbeitsblatt','Tafel','Stempelkissen, Lupen, Arbeitsblatt'])}}
+);
+
 window.addEventListener('hashchange',route);
 route();
 
