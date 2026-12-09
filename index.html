@@ -4997,6 +4997,22 @@ TOPICS.push(
   rows:ST('Fühlkiste: Einige Kinder ertasten Gegenstände mit geschlossenen Augen. Impulsfrage: „Womit hast du das herausgefunden?“','Lesetext in Partnerarbeit lesen, Lückentext, Richtig-falsch-Aufgabe und Zuordnung bearbeiten.','Aufgaben der Haut an der Tafel sammeln (schützen, fühlen, kühlen), Tabelle gemeinsam vergleichen.','Fingerabdrücke herstellen und mit der Lupe betrachten; Selbsteinschätzung.',['Fühlkiste mit Alltagsgegenständen','Arbeitsblatt','Tafel','Stempelkissen, Lupen, Arbeitsblatt'])}}
 );
 
+/* teil:2026-12-09_punktstrich.js */
+TOPICS.push(
+{id:'punktstrich',fach:'ma',titel:'Klammer und Punkt vor Strich',bereich:'Zahlen und Operationen',kl:[3,4],mon:[12,1],desc:'Rechenregeln kennenlernen: Klammern zuerst, Punktrechnung vor Strichrechnung.',
+ kompetenz:'Zahlen und Operationen – Rechenoperationen verstehen und beherrschen: Die Kinder wenden die Regeln „Klammer zuerst“ und „Punkt vor Strich“ an, berechnen Aufgaben mit mehreren Rechenzeichen und setzen Klammern passend ein.',
+ blocks:()=>[TX('Manchmal stehen in einer Aufgabe mehrere Rechenzeichen. Damit alle das gleiche Ergebnis bekommen, gibt es feste Regeln.\n\nRegel 1: Was in der Klammer steht, rechnest du zuerst.\nBeispiel: (8 + 2) · 5 = 10 · 5 = 50\n\nRegel 2: Punktrechnung geht vor Strichrechnung. Mal (·) und geteilt (:) sind Punktrechnungen. Plus (+) und minus (−) sind Strichrechnungen. Ohne Klammer rechnest du also zuerst mal oder geteilt.\nBeispiel: 8 + 2 · 5 = 8 + 10 = 18\n\nRegel 3: Stehen nur Plus und Minus in der Aufgabe, rechnest du von links nach rechts.\nBeispiel: 20 − 5 + 3 = 15 + 3 = 18','info'),
+  GP('Setze die fehlenden Wörter ein.','Was in der *Klammer* steht, rechnest du zuerst. Mal und geteilt sind *Punktrechnungen*. Plus und minus sind *Strichrechnungen*. Ohne Klammer rechnest du zuerst *mal* oder geteilt.'),
+  TF('Richtig oder falsch? Kreuze an.',['+Bei 3 + 4 · 2 rechnest du zuerst 4 · 2.','-Das Ergebnis von 3 + 4 · 2 ist 14.','+Das Ergebnis von (3 + 4) · 2 ist 14.','+Geteilt ist eine Punktrechnung.','-Minus ist eine Punktrechnung.']),
+  TB('Rechne. Achte auf die Regeln.',['Aufgabe','Ergebnis'],[['5 + 3 · 4','?17'],['(5 + 3) · 4','?32'],['20 − 12 : 4','?17'],['(20 − 12) : 4','?2'],['6 · 5 − 10','?20'],['6 · (5 − 3)','?12']]),
+  MT('Was passt zusammen? Verbinde.',['7 + 3 · 2 = 13','(7 + 3) · 2 = 20','7 · 3 + 2 = 23','7 · (3 + 2) = 35']),
+  TB('Setze Klammern so, dass das Ergebnis stimmt.',['Aufgabe','mit Klammer'],[['2 + 3 · 4 = 20','?(2 + 3) · 4 = 20'],['10 − 4 · 2 = 12','?(10 − 4) · 2 = 12'],['18 : 3 + 3 = 3','?18 : (3 + 3) = 3'],['5 · 6 − 2 = 20','?5 · (6 − 2) = 20']]),
+  SC('Ich kann Aufgaben mit Klammern richtig rechnen.','Ich weiß, dass Punktrechnung vor Strichrechnung geht.')],
+ reihe:[['Gleiche Aufgabe, andere Ergebnisse?','Aufgaben mit mehreren Rechenzeichen vergleichen und Ergebnisse besprechen'],['Klammern zuerst','Klammeraufgaben an Sachsituationen rechnen'],['Punkt vor Strich','Punktrechnungen und Strichrechnungen unterscheiden und anwenden'],['Von links nach rechts','Aufgaben mit mehreren Strichrechnungen lösen'],['Klammern setzen','Klammern so einsetzen, dass ein Ergebnis stimmt'],['Rechenregel-Rätsel','Eigene Aufgaben erfinden und mit einem Partner tauschen']],
+ stunde:{thema:'Klammer und Punkt vor Strich',ziel:'Die Kinder können die Regeln „Klammer zuerst“ und „Punkt vor Strich“ anwenden und Aufgaben mit mehreren Rechenzeichen richtig lösen.',
+  rows:ST('Aufgabe 8 + 2 · 5 an der Tafel. Die Kinder rechnen und vergleichen: „Warum haben wir verschiedene Ergebnisse?“','Lesetext und Regeln lesen, Beispiele an der Tafel nachrechnen, Arbeitsblatt bearbeiten.','Ergebnisse mit dem Partner vergleichen, Regeln als Merksatz an der Tafel festhalten.','Klammer-Quiz: Die Lehrkraft nennt eine Aufgabe, die Kinder zeigen mit Fingern, was zuerst gerechnet wird.',['Tafel','Arbeitsblatt','Tafel, Partnerarbeit','Sitzkreis'])}}
+);
+
 window.addEventListener('hashchange',route);
 route();
 
