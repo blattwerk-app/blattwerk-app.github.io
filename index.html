@@ -5029,6 +5029,23 @@ TOPICS.push(
   rows:ST('Die Lehrkraft zeigt Bildkarten (Schnee, Boot, Haar). Die Kinder sprechen die Wörter deutlich und hören den langen Selbstlaut. Wie schreibt man sie?','Merkkasten lesen, Lückentext ausfüllen, Wörter sortieren und Rätsel verbinden.','Gemeinsam festhalten: „Nur a, e und o werden verdoppelt. Diese Wörter merke ich mir.“ Ergebnisse vergleichen.','Die Kinder schreiben drei Merkwörter auf Karteikarten für die Wörterkartei.',['Bildkarten, Tafel','Arbeitsblatt','Tafel','Karteikarten'])}}
 );
 
+/* teil:2026-12-14_fuchs.js */
+TOPICS.push(
+{id:'fuchs',fach:'su',titel:'Der Fuchs',bereich:'Natur und Leben',kl:[3],mon:[12,1,2],
+ desc:'Ein Steckbrief des Rotfuchses: Aussehen, Nahrung, Fuchsbau und wie er durch den Winter kommt.',
+ kompetenz:'Natur und Leben – Tiere und ihre Lebensräume: Die Kinder beschreiben Merkmale, Lebensweise und Nahrung des Rotfuchses und erklären, wie er an seinen Lebensraum angepasst ist.',
+ blocks:()=>[
+  TX('Der Rotfuchs hat ein rotbraunes Fell, eine helle Brust und einen langen, buschigen Schwanz. Er ist mit dem Hund verwandt.\n\nFüchse leben im Wald, auf Feldern und manchmal sogar in der Stadt. Ihre Wohnung ist der Fuchsbau. Er liegt unter der Erde und hat mehrere Eingänge. Tagsüber ruht der Fuchs oft. In der Dämmerung und in der Nacht geht er auf Nahrungssuche.\n\nDer Fuchs ist ein Allesfresser. Am liebsten frisst er Mäuse. Er frisst aber auch Regenwürmer, Käfer, Beeren und Obst. Der Fuchs kann sehr gut hören und riechen. Er hört sogar Mäuse unter dem Schnee. Dann springt er in einem hohen Bogen auf sie. Das nennt man Mäuselsprung.\n\nIm Winter hält der Fuchs keinen Winterschlaf. Ein dichtes Winterfell hält ihn warm.\n\nIm Frühling bekommt die Füchsin im Bau ihre Jungen. Die Mutter heißt Fähe, der Vater heißt Rüde. Die Jungen heißen Welpen. Sie trinken Milch bei der Mutter. Der Fuchs ist also ein Säugetier.','info'),
+  GP('Setze die fehlenden Wörter ein.','Der Fuchs ist mit dem *Hund* verwandt. Seine Wohnung heißt *Fuchsbau*. Der Fuchs ist ein *Allesfresser*. Am liebsten frisst er *Mäuse*. Im Winter hält ihn ein dichtes *Winterfell* warm.'),
+  TF('Richtig oder falsch? Kreuze an.',['+Der Fuchs geht vor allem in der Dämmerung und in der Nacht auf Nahrungssuche.','-Der Fuchs hält einen langen Winterschlaf.','+Der Fuchs kann sehr gut hören und riechen.','-Der Fuchsbau hat nur einen einzigen Eingang.','+Die jungen Füchse trinken Milch bei ihrer Mutter.']),
+  MT('Was passt zusammen? Verbinde.',['Fähe = die Fuchsmutter','Rüde = der Fuchsvater','Welpen = die jungen Füchse','Fuchsbau = die Wohnung unter der Erde','Mäuselsprung = Sprung in einem hohen Bogen auf eine Maus']),
+  TB('Ergänze den Steckbrief.',['Steckbrief','Rotfuchs'],[['Fell','?rotbraun, helle Brust, buschiger Schwanz'],['Lebensraum','?Wald, Felder, manchmal Stadt'],['Wohnung','?Fuchsbau unter der Erde'],['Nahrung','?Mäuse, Regenwürmer, Käfer, Beeren, Obst'],['im Winter','?kein Winterschlaf, dichtes Winterfell']]),
+  SC('Ich kann einen Steckbrief über den Fuchs ausfüllen.','Ich weiß, wie der Fuchs durch den Winter kommt.')],
+ reihe:[['Wer ist der Fuchs?','Vorwissen sammeln, Aussehen beschreiben, Verwandtschaft mit dem Hund'],['Der Fuchsbau','Lebensraum und Wohnung, Tagesablauf: ruhen und jagen'],['Was frisst der Fuchs?','Allesfresser, gutes Gehör und guter Geruchssinn, der Mäuselsprung'],['Der Fuchs im Winter','Winterfell statt Winterschlaf, Vergleich mit anderen Tieren'],['Fuchsfamilie','Fähe, Rüde und Welpen; der Fuchs als Säugetier'],['Mein Fuchs-Steckbrief','Steckbrief gestalten und vorstellen']],
+ stunde:{thema:'Der Fuchs – ein Steckbrief',ziel:'Die Kinder können wichtige Merkmale und die Lebensweise des Fuchses aus einem Sachtext entnehmen und in einem Steckbrief festhalten.',
+  rows:ST('Bild eines Fuchses im Schnee. Impulsfrage: „Was weißt du schon über den Fuchs?“ Vorwissen an der Tafel sammeln.','Lesetext in Partnerarbeit lesen, Lückentext, Richtig-falsch-Aufgabe und Zuordnung bearbeiten.','Steckbrief gemeinsam vergleichen, Vorwissen von der Tafel überprüfen und ergänzen.','Rätsel: Ein Kind beschreibt ein Merkmal, die anderen raten den Fachbegriff; Selbsteinschätzung.',['Bildkarte Fuchs','Arbeitsblatt','Tafel','Wortkarten Fähe, Rüde, Welpen, Fuchsbau'])}}
+);
+
 window.addEventListener('hashchange',route);
 route();
 
