@@ -5046,6 +5046,22 @@ TOPICS.push(
   rows:ST('Bild eines Fuchses im Schnee. Impulsfrage: „Was weißt du schon über den Fuchs?“ Vorwissen an der Tafel sammeln.','Lesetext in Partnerarbeit lesen, Lückentext, Richtig-falsch-Aufgabe und Zuordnung bearbeiten.','Steckbrief gemeinsam vergleichen, Vorwissen von der Tafel überprüfen und ergänzen.','Rätsel: Ein Kind beschreibt ein Merkmal, die anderen raten den Fachbegriff; Selbsteinschätzung.',['Bildkarte Fuchs','Arbeitsblatt','Tafel','Wortkarten Fähe, Rüde, Welpen, Fuchsbau'])}}
 );
 
+/* teil:2026-12-16_bruchgroessen.js */
+TOPICS.push(
+{id:'bruchgroessen',fach:'ma',titel:'Halbe, Viertel und Dreiviertel bei Größen',bereich:'Größen und Messen',kl:[3,4],mon:[12,1,2],desc:'Größenangaben mit ½, ¼ und ¾ verstehen und in Gramm, Milliliter, Minuten und Zentimeter umrechnen.',
+ kompetenz:'Größen und Messen – Größenvorstellungen und Umgang mit Größen: Die Kinder verstehen einfache Bruchzahlen (½, ¼, ¾) in Größenangaben, rechnen sie in die kleinere Einheit um und nutzen sie in Sachsituationen.',
+ blocks:()=>[TX('Beim Plätzchenbacken, beim Einkaufen oder bei der Uhrzeit hörst du oft die Wörter „halb“, „Viertel“ und „Dreiviertel“. Sie beschreiben Teile von einem Ganzen.\n\nTeilst du ein Ganzes in 2 gleich große Teile, ist ein Teil die Hälfte. Man schreibt ½.\nTeilst du ein Ganzes in 4 gleich große Teile, ist ein Teil ein Viertel. Man schreibt ¼. Drei solche Teile sind drei Viertel, also ¾. Vier Viertel ergeben wieder das Ganze.\n\nSo rechnest du um: Du teilst das Ganze.\n1 kg = 1000 g, also ½ kg = 500 g und ¼ kg = 250 g.\n1 l = 1000 ml, also ½ l = 500 ml und ¼ l = 250 ml.\n1 h = 60 min, also ½ h = 30 min und ¼ h = 15 min.\n\nFür drei Viertel nimmst du ein Viertel dreimal: ¾ h = 15 min + 15 min + 15 min = 45 min.','info'),
+  GP('Setze die fehlenden Wörter und Zahlen ein.','Teilst du ein Ganzes in 2 gleich große Teile, ist ein Teil die *Hälfte*. Teilst du ein Ganzes in 4 gleich große Teile, ist ein Teil ein *Viertel*. *Vier* Viertel ergeben ein Ganzes. Eine halbe Stunde hat *30* Minuten. Ein Viertelliter sind *250* ml.'),
+  TF('Richtig oder falsch? Kreuze an.',['+Eine Dreiviertelstunde hat 45 Minuten.','-Ein halbes Kilogramm sind 250 g.','+Ein Viertelliter sind 250 ml.','-Ein halber Meter sind 25 cm.','+Vier Viertel ergeben ein Ganzes.']),
+  TB('Ergänze die Tabelle.',['Das Ganze','die Hälfte (½)','ein Viertel (¼)','drei Viertel (¾)'],[['1 kg = 1000 g','?500 g','?250 g','?750 g'],['1 l = 1000 ml','500 ml','?250 ml','?750 ml'],['1 h = 60 min','?30 min','15 min','?45 min'],['1 m = 100 cm','?50 cm','?25 cm','75 cm']]),
+  MT('Was passt zusammen? Verbinde.',['½ kg = 500 g','¼ l = 250 ml','¾ h = 45 min','½ m = 50 cm','¼ h = 15 min']),
+  TB('Löse die Sachaufgaben.',['Aufgabe','Antwort'],[['Im Plätzchenrezept steht: ½ kg Mehl. Wie viel Gramm sind das?','?500 g'],['Die Plätzchen backen eine Viertelstunde im Ofen. Wie viele Minuten sind das?','?15 min'],['Mia trinkt ¼ l Milch. Ihr Bruder trinkt auch ¼ l. Wie viel trinken beide zusammen?','?½ l = 500 ml'],['Der Weg zum Weihnachtsmarkt dauert eine Dreiviertelstunde. Wie viele Minuten sind das?','?45 min']]),
+  SC('Ich weiß, was ½, ¼ und ¾ bedeuten.','Ich kann ½ kg, ¼ l und ¾ h in Gramm, Milliliter und Minuten umrechnen.')],
+ reihe:[['Halb und Viertel im Alltag','Rezepte, Verpackungen und Uhrzeiten mit ½, ¼ und ¾ sammeln'],['Ein Ganzes teilen','Papierstreifen und Kreise in Hälften und Viertel falten'],['Halbe und Viertel Kilogramm','Mit der Waage 500 g und 250 g abwiegen'],['Halbe und Viertel Liter','Wasser in Messbecher umfüllen und vergleichen'],['Viertelstunde und Dreiviertelstunde','An der Lernuhr Zeitspannen zeigen und umrechnen'],['Wir backen nach Rezept','Sachaufgaben zu einem Plätzchenrezept lösen']],
+ stunde:{thema:'Halbe, Viertel und Dreiviertel bei Größen',ziel:'Die Kinder können Größenangaben mit ½, ¼ und ¾ in die kleinere Einheit umrechnen (g, ml, min, cm).',
+  rows:ST('Ein Plätzchenrezept mit ½ kg Mehl und ¼ l Milch wird gezeigt: „Wie viel Gramm Mehl müssen wir abwiegen?“','Papierstreifen in Hälften und Viertel falten, Lesetext lesen, Arbeitsblatt bearbeiten.','Ergebnisse vergleichen, Umrechnungstabelle an der Tafel festhalten.','Blitzrunde: Die Lehrkraft nennt eine Angabe (z. B. ¾ h), die Kinder nennen die kleinere Einheit.',['Rezeptkarte, Mehlpackung, Messbecher','Papierstreifen, Arbeitsblatt','Tafel','Sitzkreis'])}}
+);
+
 window.addEventListener('hashchange',route);
 route();
 
