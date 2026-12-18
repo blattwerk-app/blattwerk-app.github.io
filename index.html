@@ -5062,6 +5062,25 @@ TOPICS.push(
   rows:ST('Ein Plätzchenrezept mit ½ kg Mehl und ¼ l Milch wird gezeigt: „Wie viel Gramm Mehl müssen wir abwiegen?“','Papierstreifen in Hälften und Viertel falten, Lesetext lesen, Arbeitsblatt bearbeiten.','Ergebnisse vergleichen, Umrechnungstabelle an der Tafel festhalten.','Blitzrunde: Die Lehrkraft nennt eine Angabe (z. B. ¾ h), die Kinder nennen die kleinere Einheit.',['Rezeptkarte, Mehlpackung, Messbecher','Papierstreifen, Arbeitsblatt','Tafel','Sitzkreis'])}}
 );
 
+/* teil:2026-12-18_e-myday.js */
+Object.assign(EN,{
+  myday:[['get up','aufstehen','⏰'],['have a shower','duschen','🚿'],['get dressed','sich anziehen','👕'],['have breakfast','frühstücken','🥣'],['brush my teeth','Zähne putzen','🪥'],['go to school','zur Schule gehen','🏫'],['do my homework','Hausaufgaben machen','📝'],['have dinner','zu Abend essen','🍽️'],['go to bed','ins Bett gehen','🛏️']]});
+EN_TOPICS.push(['myday','My day (Mein Tagesablauf)']);
+
+TOPICS.push(
+{id:'e-myday',fach:'en',titel:'My day',bereich:EK,kl:[4],mon:[1,2],desc:'Den eigenen Tagesablauf auf Englisch beschreiben: I get up. I have breakfast. I go to bed.',
+ kompetenz:'Kommunikation – sprachliches Handeln: Die Kinder benennen Tätigkeiten aus dem Alltag und beschreiben ihren Tagesablauf mit einfachen Sätzen (In the morning, I …).',
+ blocks:()=>[MA('vokabel',1,{thema:'myday',mode:'bild'},6),MA('vokabel',2,{thema:'myday',mode:'verbinden'},5),
+  TX('Hi, I’m Sam. This is my day.\nIn the morning, I get up. I have a shower and I get dressed.\nI have breakfast. Then I brush my teeth.\nI go to school by bus.\nIn the afternoon, I do my homework. Then I play with my friends.\nIn the evening, I have dinner with my family.\nAt night, I go to bed.','plain'),
+  TF('Richtig oder falsch? Lies den Text und kreuze an.',['+Sam gets up in the morning.','-Sam goes to school by bike.','+Sam plays with friends in the afternoon.','-Sam has dinner in the morning.']),
+  MT('Match. Verbinde.',['in the morning = am Morgen','in the afternoon = am Nachmittag','in the evening = am Abend','at night = in der Nacht','then = dann']),
+  LN('Write about your morning. Schreibe über deinen Morgen: In the morning, I …',3),
+  SC('I can say what I do every day.','I can say: In the morning, I get up.')],
+ reihe:[['My day words','Tätigkeiten mit Bildkarten und Pantomime einführen'],['In the morning','Morgenroutine: I get up. I get dressed.'],['Morning, afternoon, evening','Tageszeiten zuordnen'],['Sam’s day','Kurzen Text lesen und verstehen'],['This is my day','Eigenen Tagesablauf als Bildergeschichte vorstellen']],
+ stunde:{thema:'Sam’s day',ziel:'Die Kinder können Tätigkeiten aus dem Tagesablauf auf Englisch benennen und einen kurzen Text über einen Tagesablauf verstehen.',
+  rows:ST('Pantomime: Lehrkraft spielt Tätigkeiten vor (aufstehen, Zähne putzen), Kinder raten mit den Bildkarten.','Wörter üben, Text über Sams Tag lesen, Arbeitsblatt bearbeiten.','Partnerarbeit: Ein Kind macht eine Tätigkeit vor, das andere sagt den Satz („You brush your teeth.“).','Einige Kinder lesen ihren Satz vor: „In the morning, I …“',['Bildkarten','Arbeitsblatt','Bildkarten','Arbeitsblatt'])}}
+);
+
 window.addEventListener('hashchange',route);
 route();
 
