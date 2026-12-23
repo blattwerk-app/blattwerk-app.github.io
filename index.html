@@ -5081,6 +5081,21 @@ TOPICS.push(
   rows:ST('Pantomime: Lehrkraft spielt Tätigkeiten vor (aufstehen, Zähne putzen), Kinder raten mit den Bildkarten.','Wörter üben, Text über Sams Tag lesen, Arbeitsblatt bearbeiten.','Partnerarbeit: Ein Kind macht eine Tätigkeit vor, das andere sagt den Satz („You brush your teeth.“).','Einige Kinder lesen ihren Satz vor: „In the morning, I …“',['Bildkarten','Arbeitsblatt','Bildkarten','Arbeitsblatt'])}}
 );
 
+/* teil:2026-12-23_geschickt.js */
+TOPICS.push(
+{id:'geschickt',fach:'ma',titel:'Geschickt rechnen: Rechenvorteile nutzen',bereich:'Zahlen und Operationen',kl:[3,4],mon:[1,2],desc:'Mit Tauschen, Zusammenfassen und runden Hilfszahlen Aufgaben schneller und sicherer im Kopf lösen.',
+ kompetenz:'Zahlen und Operationen – Rechenoperationen verstehen und beherrschen: Die Kinder nutzen Rechengesetze (Tauschen, Zusammenfassen) und Hilfsaufgaben mit runden Zahlen als Rechenvorteile und begründen ihre Rechenwege.',
+ blocks:()=>[TX('Mit diesen Tricks rechnest du schwere Aufgaben leichter.\n\nTrick 1: Tauschen. Bei Plus und Mal darfst du die Zahlen tauschen. Das Ergebnis bleibt gleich.\n\nTrick 2: Passende Zahlen zusammenfassen. Suche Zahlen, die zusammen einen Zehner oder Hunderter ergeben. Rechne sie zuerst.\nBeispiel: 37 + 48 + 13 = 37 + 13 + 48 = 50 + 48 = 98\nBeim Malnehmen helfen 2 · 5 = 10 und 4 · 25 = 100.\nBeispiel: 4 · 7 · 25 = 4 · 25 · 7 = 100 · 7 = 700\n\nTrick 3: Mit einer runden Zahl rechnen. Statt + 99 rechnest du + 100 − 1. Statt − 99 rechnest du − 100 + 1.\nBeispiel: 246 + 99 = 246 + 100 − 1 = 345\nBeispiel: 9 · 15 = 10 · 15 − 15 = 150 − 15 = 135\n\nAchtung: Bei Minus und Geteilt darfst du nicht tauschen!','info'),
+  GP('Setze die fehlenden Wörter und Zahlen ein.','Bei Plus und *Mal* darfst du die Zahlen tauschen. Das *Ergebnis* bleibt dabei gleich. Bei Minus und *Geteilt* darfst du nicht tauschen. Suche Zahlen, die zusammen einen *Zehner* oder Hunderter ergeben. Statt + 99 rechnest du + *100* − 1.'),
+  TF('Richtig oder falsch? Kreuze an.',['+7 + 58 + 3 rechnest du geschickt so: 7 + 3 + 58.','-Bei 20 − 5 darfst du die Zahlen tauschen.','+4 · 25 = 100','-345 + 99 = 445','+Für 9 · 15 kannst du 10 · 15 − 15 rechnen.']),
+  TB('Rechne geschickt. Schreibe deinen Rechenweg auf.',['Aufgabe','So rechne ich geschickt','Ergebnis'],[['26 + 59 + 4','?26 + 4 + 59 = 30 + 59','?89'],['5 · 13 · 2','?5 · 2 · 13 = 10 · 13','?130'],['25 · 9 · 4','?25 · 4 · 9 = 100 · 9','?900'],['367 + 99','?367 + 100 − 1','?466']]),
+  MT('Was passt zusammen? Verbinde.',['48 + 37 + 2 = 87','4 · 16 · 25 = 1600','199 + 54 = 253','2 · 43 · 5 = 430','9 · 12 = 108']),
+  SC('Ich kann Aufgaben durch Tauschen und Zusammenfassen geschickt rechnen.','Ich weiß, dass ich bei Minus und Geteilt nicht tauschen darf.')],
+ reihe:[['Wer rechnet am schnellsten?','Verschiedene Rechenwege für eine Aufgabe vergleichen'],['Tauschaufgaben','Bei Plus und Mal tauschen, bei Minus und Geteilt prüfen'],['Zehner und Hunderter finden','Passende Zahlen bei Plusaufgaben zusammenfassen'],['Geschickt malnehmen','Mit 2 · 5 und 4 · 25 Malaufgaben vereinfachen'],['Mit runden Zahlen rechnen','Hilfsaufgaben mit 99, 199 und 10 mal'],['Geschickt oder schriftlich?','Aufgaben sortieren und den passenden Rechenweg wählen']],
+ stunde:{thema:'Geschickt rechnen: Tauschen und Zusammenfassen',ziel:'Die Kinder können Plus- und Malaufgaben mit drei Zahlen durch Tauschen und Zusammenfassen geschickt rechnen und ihren Rechenweg erklären.',
+  rows:ST('An der Tafel steht 37 + 48 + 13. Die Kinder rechnen still und stellen danach ihre Rechenwege vor: „Welcher Weg war am leichtesten?“','Lesetext und Tricks lesen, Beispiele gemeinsam nachrechnen, Arbeitsblatt in Einzelarbeit bearbeiten.','Rechenwege mit dem Partner vergleichen, Tricks als Merkplakat an der Tafel festhalten.','Blitzrunde: Die Lehrkraft nennt eine Aufgabe, die Kinder sagen, welchen Trick sie nutzen.',['Tafel','Arbeitsblatt','Tafel, Plakat, Partnerarbeit','Sitzkreis'])}}
+);
+
 window.addEventListener('hashchange',route);
 route();
 
