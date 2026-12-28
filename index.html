@@ -5112,6 +5112,24 @@ TOPICS.push(
   rows:ST('Die Lehrkraft liest vor: „Ich friere. Es ist kalt.“ Die Kinder machen mit Wortkarten aus zwei Sätzen einen Satz.','Merkkasten lesen, Bindewörter einsetzen, Satzteile zuordnen und Sätze verbinden.','Ergebnisse vergleichen und festhalten: „Vor aber, weil und wenn steht ein Komma. Nach weil und wenn rückt das Verb ans Ende.“','Satzkette: Ein Kind beginnt einen Satz, ein anderes führt ihn mit einem Bindewort weiter.',['Satzstreifen, Wortkarten','Arbeitsblatt','Tafel','–'])}}
 );
 
+/* teil:2026-12-28_loesen.js */
+TOPICS.push(
+{id:'loesen',fach:'su',titel:'Was löst sich in Wasser?',bereich:'Natur und Leben',kl:[3,4],mon:[1,2],
+ desc:'Versuche mit Salz, Zucker, Sand und Öl: Welche Stoffe lösen sich in Wasser und wie bekommt man das Salz zurück?',
+ kompetenz:'Natur und Leben – Stoffe und ihre Eigenschaften: Die Kinder untersuchen in Versuchen, welche Stoffe sich in Wasser lösen, halten ihre Beobachtungen fest und beschreiben, wie man Stoffe wieder vom Wasser trennen kann.',
+ blocks:()=>[
+  TX('Rührst du Salz in ein Glas Wasser, siehst du es bald nicht mehr. Ist es verschwunden? Nein! Das Salz hat sich in winzige Teilchen verteilt. Sie sind so klein, dass du sie nicht sehen kannst. Man sagt: Das Salz hat sich gelöst. Salz und Zucker sind wasserlöslich. In warmem Wasser löst sich Zucker schneller als in kaltem. Auch Umrühren hilft.\n\nSand löst sich nicht in Wasser. Er sinkt auf den Boden. Auch Speiseöl löst sich nicht. Es schwimmt oben auf dem Wasser.\n\nManche Stoffe kann man wieder vom Wasser trennen. Gießt du Wasser mit Sand durch einen Kaffeefilter, bleibt der Sand im Filter. Gelöstes Salz läuft mit dem Wasser durch den Filter. Lässt du Salzwasser aber einige Tage in einer flachen Schale stehen, verdunstet das Wasser. Das Salz bleibt in der Schale zurück.','info'),
+  TX('Forscherregel: Probiere beim Forschen keine Stoffe. Auch klares Wasser kann gelöste Stoffe enthalten.','merk'),
+  TB('Versuch: Rühre jeden Stoff in ein eigenes Glas Wasser. Vermute zuerst. Kreuze dann an, was du beobachtest.',['Stoff','Meine Vermutung','löst sich','löst sich nicht'],[['Salz','','?✗',''],['Zucker','','?✗',''],['Sand','','','?✗'],['Speiseöl','','','?✗']]),
+  GP('Setze die fehlenden Wörter ein.','Salz und Zucker sind *wasserlöslich*. Sand sinkt auf den *Boden*. Speiseöl *schwimmt* oben auf dem Wasser. In *warmem* Wasser löst sich Zucker schneller als in kaltem.'),
+  TF('Richtig oder falsch? Kreuze an.',['+Gelöstes Salz ist noch im Wasser, auch wenn man es nicht sieht.','-Sand löst sich in Wasser auf.','+Umrühren hilft beim Lösen von Zucker.','-Gelöstes Salz bleibt im Kaffeefilter hängen.']),
+  LN('Wie bekommst du das Salz aus dem Salzwasser zurück? Erkläre.',3),
+  SC('Ich kann Stoffe nennen, die sich in Wasser lösen.','Ich kann erklären, wie man Salz und Wasser trennt.')],
+ reihe:[['Ist das Salz verschwunden?','Vermutungen sammeln, Forscherregeln besprechen'],['Was löst sich in Wasser?','Versuche mit Salz, Zucker, Sand und Speiseöl'],['Schneller lösen','Zucker in kaltem und warmem Wasser vergleichen, mit und ohne Umrühren'],['Stoffe trennen','Sandwasser und Salzwasser durch einen Kaffeefilter gießen'],['Das Salz kommt zurück','Salzwasser in flachen Schalen verdunsten lassen, Ergebnis nach einigen Tagen beobachten']],
+ stunde:{thema:'Was löst sich in Wasser?',ziel:'Die Kinder können mit einem Versuch untersuchen, welche Stoffe sich in Wasser lösen, und ihre Beobachtungen in einer Tabelle festhalten.',
+  rows:ST('Die Lehrkraft rührt Salz in ein Glas Wasser, bis es nicht mehr zu sehen ist. Impulsfrage: „Ist das Salz verschwunden?“ Vermutungen sammeln.','Forscherregel besprechen. Vermutungen eintragen, Versuche in Gruppen durchführen, Tabelle ausfüllen. Danach Lesetext lesen und Lückentext bearbeiten.','Beobachtungen vergleichen und an der Tafel ordnen: löst sich – löst sich nicht. Begriff „wasserlöslich“ klären.','Eine flache Schale mit Salzwasser aufstellen: „Was sehen wir in einigen Tagen?“ Selbsteinschätzung.',['Glas, Wasser, Salz, Löffel','Gläser, Löffel, Salz, Zucker, Sand, Speiseöl, Arbeitsblatt','Tafel, Wortkarten','flache Schale, Salzwasser'])}}
+);
+
 window.addEventListener('hashchange',route);
 route();
 
