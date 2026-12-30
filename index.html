@@ -5130,6 +5130,22 @@ TOPICS.push(
   rows:ST('Die Lehrkraft rührt Salz in ein Glas Wasser, bis es nicht mehr zu sehen ist. Impulsfrage: „Ist das Salz verschwunden?“ Vermutungen sammeln.','Forscherregel besprechen. Vermutungen eintragen, Versuche in Gruppen durchführen, Tabelle ausfüllen. Danach Lesetext lesen und Lückentext bearbeiten.','Beobachtungen vergleichen und an der Tafel ordnen: löst sich – löst sich nicht. Begriff „wasserlöslich“ klären.','Eine flache Schale mit Salzwasser aufstellen: „Was sehen wir in einigen Tagen?“ Selbsteinschätzung.',['Glas, Wasser, Salz, Löffel','Gläser, Löffel, Salz, Zucker, Sand, Speiseöl, Arbeitsblatt','Tafel, Wortkarten','flache Schale, Salzwasser'])}}
 );
 
+/* teil:2026-12-30_rechentabellen.js */
+TOPICS.push(
+{id:'rechentabellen',fach:'ma',titel:'Rechnen mit Tabellen',bereich:'Größen und Messen',kl:[3,4],mon:[1,2],desc:'Von einem auf viele schließen: Preise und Mengen mit einer Tabelle berechnen.',
+ kompetenz:'Größen und Messen – Sachsituationen: Die Kinder nutzen Tabellen als Hilfe beim Lösen von Sachaufgaben, schließen von einer Menge auf andere Mengen und prüfen, ob das in der Situation sinnvoll ist.',
+ blocks:()=>[TX('Eine Tabelle hilft dir, wenn du Preise oder Mengen ausrechnen willst.\n\nBeispiel: 1 Heft kostet 2 €. Jedes Heft kostet gleich viel.\n1 Heft → 2 €\n2 Hefte → 4 €\n4 Hefte → 8 €\n\nRegel 1: Doppelt so viele Hefte kosten doppelt so viel. Halb so viele Hefte kosten halb so viel.\n\nRegel 2: Kennst du den Preis für 1 Stück, rechnest du mal: 5 Hefte kosten 5 · 2 € = 10 €.\n\nRegel 3: Kennst du den Preis für mehrere Stücke, teilst du zuerst. 3 Stifte kosten 6 €. Dann kostet 1 Stift 6 € : 3 = 2 €.\n\nAchtung: Das klappt nicht immer! Ein Kind ist mit 5 Jahren 1 m 10 cm groß. Mit 10 Jahren ist es nicht doppelt so groß.','info'),
+  GP('Setze die fehlenden Wörter ein.','Eine *Tabelle* hilft beim Ausrechnen von Preisen. Doppelt so viele Hefte kosten *doppelt* so viel. Kennst du den Preis für 1 Stück, rechnest du *mal*. Kennst du den Preis für mehrere Stücke, musst du zuerst *teilen*.'),
+  TB('1 Brötchen kostet 50 Cent. Fülle die Tabelle aus.',['Brötchen','Preis'],[['1','50 Cent'],['2','?1 €'],['4','?2 €'],['8','?4 €'],['10','?5 €']]),
+  TB('3 Eintrittskarten kosten 12 €. Jede Karte kostet gleich viel. Rechne zuerst den Preis für 1 Karte aus.',['Karten','Preis'],[['3','12 €'],['1','?4 €'],['2','?8 €'],['5','?20 €'],['6','?24 €']]),
+  TB('Kannst du das mit einer Tabelle ausrechnen? Kreuze an.',['Frage','ja','nein'],[['1 Apfelsaft kostet 2 €. Jeder Saft kostet gleich viel. Was kosten 6?','?✗',''],['Mia ist mit 4 Jahren 1 m groß. Wie groß ist sie mit 8 Jahren?','','?✗'],['In 1 Kiste sind 12 Flaschen. In jeder Kiste sind gleich viele. Wie viele sind in 3 Kisten?','?✗','']]),
+  LN('Rechne und schreibe eine Antwort: 4 Hefte kosten 12 €. Jedes Heft kostet gleich viel. Wie viel kosten 7 Hefte?',3),
+  SC('Ich kann mit einer Tabelle Preise und Mengen ausrechnen.','Ich kann vom Preis für mehrere Stücke auf den Preis für 1 Stück schließen.')],
+ reihe:[['Was kostet das zusammen?','Einkaufssituationen spielen und Preise in einer Tabelle ordnen'],['Von einem auf viele','Mit dem Preis für 1 Stück malnehmen'],['Doppelt und halb','Beziehungen in der Tabelle finden und nutzen'],['Von vielen auf eins','Zuerst teilen, dann malnehmen'],['Klappt das immer?','Passende und unpassende Situationen unterscheiden'],['Unsere Tabellen-Aufgaben','Eigene Sachaufgaben schreiben und tauschen']],
+ stunde:{thema:'Von einem auf viele: Rechnen mit Tabellen',ziel:'Die Kinder können Preise mithilfe einer Tabelle berechnen und ihren Rechenweg erklären.',
+  rows:ST('Ein kleiner Schulladen steht bereit: „1 Heft kostet 2 €. Was kosten 2, 4 und 5 Hefte?“ Die Kinder nennen ihre Ideen.','Lesetext lesen, Beispieltabelle gemeinsam an der Tafel ergänzen, danach das Arbeitsblatt bearbeiten.','Rechenwege vergleichen: Wo wurde verdoppelt, malgenommen oder geteilt? Pfeile in die Tafeltabelle zeichnen.','Blitzrunde: „Klappt das mit einer Tabelle?“ Die Kinder zeigen Daumen hoch oder runter und begründen.',['Hefte, Preisschild','Tafel, Arbeitsblatt','Tafel','Sitzkreis'])}}
+);
+
 window.addEventListener('hashchange',route);
 route();
 
