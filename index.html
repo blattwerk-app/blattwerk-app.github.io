@@ -5146,6 +5146,25 @@ TOPICS.push(
   rows:ST('Ein kleiner Schulladen steht bereit: „1 Heft kostet 2 €. Was kosten 2, 4 und 5 Hefte?“ Die Kinder nennen ihre Ideen.','Lesetext lesen, Beispieltabelle gemeinsam an der Tafel ergänzen, danach das Arbeitsblatt bearbeiten.','Rechenwege vergleichen: Wo wurde verdoppelt, malgenommen oder geteilt? Pfeile in die Tafeltabelle zeichnen.','Blitzrunde: „Klappt das mit einer Tabelle?“ Die Kinder zeigen Daumen hoch oder runter und begründen.',['Hefte, Preisschild','Tafel, Arbeitsblatt','Tafel','Sitzkreis'])}}
 );
 
+/* teil:2027-01-01_e-jobs.js */
+Object.assign(EN,{
+  jobs:[['teacher','Lehrerin / Lehrer','👩‍🏫'],['doctor','Ärztin / Arzt','👨‍⚕️'],['police officer','Polizistin / Polizist','👮'],['firefighter','Feuerwehrfrau / Feuerwehrmann','👩‍🚒'],['cook','Köchin / Koch','👨‍🍳'],['farmer','Landwirtin / Landwirt','👩‍🌾'],['builder','Bauarbeiterin / Bauarbeiter','👷'],['pilot','Pilotin / Pilot','👨‍✈️'],['mechanic','Mechanikerin / Mechaniker','👩‍🔧']]});
+EN_TOPICS.push(['jobs','Jobs (Berufe)']);
+
+TOPICS.push(
+{id:'e-jobs',fach:'en',titel:'Jobs',bereich:EK,kl:[4],mon:[1,2,3],desc:'Berufe auf Englisch benennen und sagen, was man werden möchte: I want to be a pilot.',
+ kompetenz:'Kommunikation – sprachliches Handeln: Die Kinder benennen Berufe, verstehen einfache Sätze über Arbeitsorte und sagen, was sie später werden möchten.',
+ blocks:()=>[MA('vokabel',1,{thema:'jobs',mode:'bild'},6),MA('vokabel',2,{thema:'jobs',mode:'verbinden'},5),
+  TX('Hi, I’m Mia. This is my family.\nMy mum is a doctor. She works in a hospital.\nMy dad is a cook. He works in a restaurant.\nMy aunt is a farmer. She works on a farm. She has got ten cows.\nMy grandpa is a teacher. He works at a school.\nAnd me? I like planes. I want to be a pilot!','plain'),
+  TF('Richtig oder falsch? Lies den Text und kreuze an.',['+Mia’s mum is a doctor.','-Mia’s dad works in a hospital.','+Mia’s aunt has got cows.','-Mia wants to be a teacher.']),
+  MT('Who works where? Lies noch einmal nach und verbinde.',['a doctor = in a hospital','a cook = in a restaurant','a farmer = on a farm','a teacher = at a school']),
+  LN('What do you want to be? Schreibe: I want to be a … Brauchst du ein neues Wort? Schlage es im Wörterbuch nach.',2),
+  SC('I can name jobs in English.','I can say: I want to be a …')],
+ reihe:[['Job words','Berufe mit Bildkarten und Pantomime einführen'],['Who works where?','Arbeitsorte zuordnen: in a hospital, on a farm'],['Mia’s family','Kurzen Text lesen und verstehen'],['What do you want to be?','Klassenumfrage: I want to be a …'],['Guess my job!','Ratespiel mit eigenen Berufe-Karten']],
+ stunde:{thema:'Mia’s family',ziel:'Die Kinder können Berufe auf Englisch benennen und einem kurzen Text entnehmen, wer wo arbeitet.',
+  rows:ST('Pantomime: Lehrkraft spielt einen Beruf vor und fragt: „What’s my job?“ Die Kinder raten mit den Bildkarten.','Wörter üben, Text über Mias Familie lesen, Arbeitsblatt bearbeiten.','Partnerarbeit: Ein Kind nennt den Arbeitsort („I work on a farm.“), das andere rät den Beruf („You are a farmer!“).','Einige Kinder lesen ihren Satz vor: „I want to be a …“',['Bildkarten','Arbeitsblatt','Bildkarten','Arbeitsblatt'])}}
+);
+
 window.addEventListener('hashchange',route);
 route();
 
